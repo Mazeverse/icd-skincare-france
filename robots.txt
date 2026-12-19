@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://icd-skincare-france.vercel.app/sitemap.xml
